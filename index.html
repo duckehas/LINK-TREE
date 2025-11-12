@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Links</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --kick: #53fc18;
+    --discord: #5865f2;
+    --twitch: #9146ff;
+    --youtube: #ff0000;
+    --page-bg: #f4f6f8;
+    --text-main: #1d1d1f;
+    --panel-bg: #fff;
+    --shadow: rgba(0,0,0,0.08);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: "Poppins", sans-serif;
+    background: var(--page-bg);
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+
+  main {
+    display: grid;
+    gap: 1.2rem;
+    width: 90%;
+    max-width: 600px;
+  }
+
+  .panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 1.5rem;
+    border-radius: 12px;
+    background: var(--panel-bg);
+    box-shadow: 0 4px 10px var(--shadow);
+    text-decoration: none;
+    color: var(--text-main);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .panel:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px var(--shadow);
+  }
+
+  .panel-content {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-weight: 500;
+    font-size: 1.05rem;
+  }
+
+  .panel-content img {
+    width: 32px;
+    height: 32px;
+  }
+
+  /* Brand theming */
+  .kick { border-left: 6px solid var(--kick); }
+  .kick:hover { box-shadow: 0 8px 20px rgba(83,252,24,0.25); }
+
+  .discord { border-left: 6px solid var(--discord); }
+  .discord:hover { box-shadow: 0 8px 20px rgba(88,101,242,0.25); }
+
+  .twitch { border-left: 6px solid var(--twitch); }
+  .twitch:hover { box-shadow: 0 8px 20px rgba(145,70,255,0.25); }
+
+  .youtube { border-left: 6px solid var(--youtube); }
+  .youtube:hover { box-shadow: 0 8px 20px rgba(255,0,0,0.25); }
+
+  @media (max-width: 480px) {
+    .panel { padding: 1rem 1.1rem; }
+    .panel-content img { width: 26px; height: 26px; }
+  }
+</style>
+</head>
+<body>
+  <main>
+    <a href="https://kick.com/duckey5656" target="_blank" class="panel kick">
+      <div class="panel-content">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/kick.svg" alt="Kick">
+        Kick
+      </div>
+      →
+    </a>
+
+    <a href="https://discord.gg/AyzMjxPd" target="_blank" class="panel discord">
+      <div class="panel-content">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/discord.svg" alt="Discord">
+        Discord
+      </div>
+      →
+    </a>
+
+    <a href="https://www.twitch.tv/duckey661" target="_blank" class="panel twitch">
+      <div class="panel-content">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitch.svg" alt="Twitch">
+        Twitch
+      </div>
+      →
+    </a>
+
+    <a href="https://www.youtube.com/@duckey5656" target="_blank" class="panel youtube">
+      <div class="panel-content">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube">
+        YouTube
+      </div>
+      →
+    </a>
+  </main>
+</body>
+</html>
